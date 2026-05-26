@@ -1,0 +1,17 @@
+{"properties": [
+  {
+    "name": "wati.template.name",
+    "type": "java.lang.String",
+    "description": "A description for 'wati.template.name'"
+  },
+  {
+    "name": "wati.tocken",
+    "type": "java.lang.String",
+    "description": "A description for 'wati.tocken'"
+  },
+  {
+    "name": "wati.endPoint.url",
+    "type": "java.lang.String",
+    "description": "A description for 'wati.endPoint.url'"
+  }
+]}
