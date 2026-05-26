@@ -1,0 +1,26 @@
+resilience4j:
+  circuitbreaker:
+    config:
+      default:
+        failureRateThreshold: 50
+        minimumNumberOfCalls: 5
+        permittedNumberOfCallsInHalfOpenState: 3
+        registerHealthIndicator: true
+        slidingWindowSize: 5
+        waitDurationInOpenState: 100s
+        automaticTransitionFromOpenToHalfOpenEnabled: true
+        eventConsumerBufferSize: 10
+spring:
+  application:
+    name: 06-CircuitBreaker-API
+management:
+  endpoints:
+   web:
+    exposure:
+     include: '*'
+   endpoint:
+    health:
+     show-details: always
+   health:
+    circuitbreakers:
+     enabled: true
